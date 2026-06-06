@@ -187,6 +187,8 @@ export default defineConfig({
                 ...manifest,
                 ...key,
                 minimum_chrome_version: '116',
+                // SubtitleCat fork: allow the service worker / side panel to fetch subtitlecat.com
+                host_permissions: ['https://subtitlecat.com/*'],
                 commands,
             };
         }
